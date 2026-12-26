@@ -1,0 +1,5 @@
+feedparser
+edge-tts
+Pillow
+requests
+google-genai
